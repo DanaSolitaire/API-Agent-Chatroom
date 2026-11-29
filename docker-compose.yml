@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      COLAB_BASE_URL: ${COLAB_BASE_URL:-}
+      COLAB_API_KEY: ${COLAB_API_KEY:-}
+      COLAB_MODEL: ${COLAB_MODEL:-colab}
+      COLAB_TIMEOUT_SECONDS: ${COLAB_TIMEOUT_SECONDS:-120}
